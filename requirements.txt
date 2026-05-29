@@ -3,5 +3,5 @@ uvicorn
 sqlalchemy
 pymysql
 python-jose
-passlib
-bcrypt
+passlib[bcrypt]
+python-multipart
